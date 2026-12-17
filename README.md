@@ -13,6 +13,32 @@ A Power BI dashboard project for exploring coffee shop sales, order volume, prod
 ### Hour 8 detail view
 ![Dashboard showing the hour 8 detail selection](hour-detail.png)
 
+Project objective
+
+Analyze coffee shop sales to understand revenue, order volume, product performance, and customer purchasing patterns. The dashboard helps identify busy periods and popular products.
+
+Key metrics
+
+Total sales: Revenue for the selected period
+
+Total orders: Number of orders placed
+
+Quantity sold: Number of items sold
+
+Sales by product category: Compares sales across categories and products
+
+Sales by day and hour: Shows when sales activity is highest
+
+Weekend vs. weekday sales: Compares sales across different day types
+
+Tools used
+
+Microsoft Power BI Desktop
+
+Microsoft Excel
+
+SQL
+
 ## Project files
 
 - **Coffee Sales Project.pbix** — Power BI report and dashboard.
@@ -38,12 +64,18 @@ A Power BI dashboard project for exploring coffee shop sales, order volume, prod
 5. Open the `coffee-sales-github` folder on your computer and select all seven files inside it. Drag them into the upload area.
 6. Enter a commit message, such as `Add coffee shop sales project`, then select **Commit changes**.
 
-### Option 2: GitHub Desktop
 
-1. Install and open GitHub Desktop, then sign in to GitHub.
-2. Select **File** → **Add local repository**. Choose this `coffee-sales-github` folder.
-3. If GitHub Desktop says this folder is not a repository, choose **Create a repository** and use the folder as the local path. Keep the existing project files.
-4. Enter a summary such as `Add coffee shop sales project`, then select **Commit to main**.
-5. Select **Publish repository**, choose visibility, and publish it to GitHub.
+Author
 
-The workbook is about 9 MB and the Power BI report is about 3 MB, within GitHub's regular per-file upload limit.
+[Hemanth Mekala]
+[https://github.com/]
+
+Future improvements
+
+Add a clear data dictionary describing each field.
+
+Document the data cleaning and transformation steps.
+
+Add findings and recommendations based on the analysis.
+
+Include a link to an online Power BI report, if available.
