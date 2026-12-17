@@ -2,6 +2,7 @@
 
 A Power BI dashboard project for exploring coffee shop sales, order volume, product performance, and sales patterns by date and hour.
 
+
 ## Dashboard screenshots
 
 ### Sales dashboard overview
@@ -13,9 +14,11 @@ A Power BI dashboard project for exploring coffee shop sales, order volume, prod
 ### Hour 8 detail view
 ![Dashboard showing the hour 8 detail selection](hour-detail.png)
 
+
 Project objective
 
 Analyze coffee shop sales to understand revenue, order volume, product performance, and customer purchasing patterns. The dashboard helps identify busy periods and popular products.
+
 
 Key metrics
 
@@ -31,6 +34,8 @@ Sales by day and hour: Shows when sales activity is highest
 
 Weekend vs. weekday sales: Compares sales across different day types
 
+
+
 Tools used
 
 Microsoft Power BI Desktop
@@ -38,6 +43,8 @@ Microsoft Power BI Desktop
 Microsoft Excel
 
 SQL
+
+
 
 ## Project files
 
