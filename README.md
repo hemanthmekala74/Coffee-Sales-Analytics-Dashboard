@@ -2,6 +2,9 @@
 
 A Power BI dashboard project for exploring coffee shop sales, order volume, product performance, and sales patterns by date and hour.
 
+Project Objective
+
+Analyze coffee shop sales to understand revenue, order volume, product performance, and customer purchasing patterns. The dashboard helps identify busy periods and popular products.
 
 ## Dashboard screenshots
 
@@ -15,74 +18,64 @@ A Power BI dashboard project for exploring coffee shop sales, order volume, prod
 ![Dashboard showing the hour 8 detail selection](hour-detail.png)
 
 
-Project objective
+Key Metrics
 
-Analyze coffee shop sales to understand revenue, order volume, product performance, and customer purchasing patterns. The dashboard helps identify busy periods and popular products.
+- **Total sales:** Revenue for the selected period.
+- **Total orders:** Number of orders placed.
+- **Quantity sold:** Number of items sold.
+- **Sales by product category:** Compares sales across categories and products.
+- **Sales by day and hour:** Shows when sales activity is highest.
+- **Weekend vs. weekday sales:** Compares sales across different day types.
 
+## Tools Used
 
-Key metrics
+- Microsoft Power BI Desktop
+- Microsoft Excel
+- SQL
 
-Total sales: Revenue for the selected period
-
-Total orders: Number of orders placed
-
-Quantity sold: Number of items sold
-
-Sales by product category: Compares sales across categories and products
-
-Sales by day and hour: Shows when sales activity is highest
-
-Weekend vs. weekday sales: Compares sales across different day types
-
-
-
-Tools used
-
-Microsoft Power BI Desktop
-
-Microsoft Excel
-
-SQL
-
-
-
-## Project files
+## Project Files
 
 - **Coffee Sales Project.pbix** — Power BI report and dashboard.
 - **Coffee Shop Sales.xlsx** — Excel sales data used by the project.
-- **MY SQL Queries.docx** — SQL queries/documentation for the project.
-- **dashboard-overview.png**, **march-detail.png**, **hour-detail.png** — dashboard screenshots.
+- **MY SQL Queries.docx** — SQL queries and project documentation.
+- **dashboard-overview.png**, **march-detail.png**, and **hour-detail.png** — dashboard screenshots.
 
-## Open the project
+## Open the Project
 
 1. Download or clone this repository.
 2. Open `Coffee Sales Project.pbix` with Microsoft Power BI Desktop.
 3. If Power BI asks for the data source, point it to `Coffee Shop Sales.xlsx` in this folder and refresh the data.
 4. Open `MY SQL Queries.docx` to review the query notes.
 
-## Upload this project to GitHub
+## Upload This Project to GitHub
 
-### Option 1: GitHub website
+### Option 1: GitHub Website
 
 1. Sign in to [GitHub](https://github.com/) and select **New repository**.
 2. Enter a repository name, such as `coffee-shop-sales-analysis`.
-3. Choose **Public** or **Private**, then select **Create repository**. You can leave the initialize-with-README option unchecked because this folder already has a README.
+3. Choose **Public** or **Private**, then select **Create repository**. Leave the initialize-with-README option unchecked because this folder already contains a README.
 4. On the new repository page, select **Add file** → **Upload files**.
-5. Open the `coffee-sales-github` folder on your computer and select all seven files inside it. Drag them into the upload area.
+5. Open the `coffee-sales-github` folder on your computer, select all seven files inside it, and drag them into the upload area.
 6. Enter a commit message, such as `Add coffee shop sales project`, then select **Commit changes**.
 
+### Option 2: GitHub Desktop
 
-Author
+1. Install and open GitHub Desktop, then sign in to GitHub.
+2. Select **File** → **Add local repository** and choose the `coffee-sales-github` folder.
+3. If GitHub Desktop says the folder is not a repository, choose **Create a repository** and use this folder as the local path. Keep the existing project files.
+4. Enter a summary such as `Add coffee shop sales project`, then select **Commit to main**.
+5. Select **Publish repository**, choose visibility, and publish it to GitHub.
 
-[Hemanth Mekala]
-[https://github.com/]
+The workbook is about 9 MB and the Power BI report is about 3 MB, within GitHub's regular per-file upload limit.
 
-Future improvements
+## Author
 
-Add a clear data dictionary describing each field.
+**Hemanth Mekala** 
+[GitHub](https://github.com/)
 
-Document the data cleaning and transformation steps.
+## Future Improvements
 
-Add findings and recommendations based on the analysis.
-
-Include a link to an online Power BI report, if available.
+- Add a data dictionary describing each field.
+- Document the data cleaning and transformation steps.
+- Add findings and recommendations based on the analysis.
+- Include a link to an online Power BI report, if available.
